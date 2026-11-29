@@ -1,6 +1,10 @@
-# Lokale virtuele omgevingen en Python-cache
+# Lokaal gegenereerde trainingsresultaten en modellen
 /models/
 /results/
+/models_gpu/
+/results_gpu/
+
+# Python-omgevingen en caches
 /.venv/
 /venv/
 __pycache__/
