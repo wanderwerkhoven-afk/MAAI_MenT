@@ -1,0 +1,51 @@
+{
+  "epsilon": 0.3,
+  "seed": 1407,
+  "epochs": 30,
+  "batch_size": 64,
+  "training_seconds": 1206.9286118699238,
+  "parameters": 14447272,
+  "tensorflow": "2.19.0",
+  "keras": "3.10.0",
+  "dataset_sha256": "959de1e93401235d7f7d1d485e26296e8247e6a094621391b8e553de3384319b",
+  "sacrebleu": "2.6.0",
+  "baseline_config": {
+    "seed": 1407,
+    "dataset_sha256": "959de1e93401235d7f7d1d485e26296e8247e6a094621391b8e553de3384319b",
+    "train": 59501,
+    "validation": 12749,
+    "test": 12749,
+    "tensorflow": "2.19.0",
+    "keras": "3.10.0",
+    "gpu": [
+      "PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')"
+    ],
+    "vocab_size": 15000,
+    "sequence_length": 20,
+    "batch_size": 64,
+    "hidden_dim": 256,
+    "intermediate_dim": 2056,
+    "num_heads": 8,
+    "dropout": 0.5,
+    "epochs": 30,
+    "optimizer": {
+      "name": "adam",
+      "learning_rate": 0.0010000000474974513,
+      "weight_decay": null,
+      "clipnorm": null,
+      "global_clipnorm": null,
+      "clipvalue": null,
+      "use_ema": false,
+      "ema_momentum": 0.99,
+      "ema_overwrite_frequency": null,
+      "loss_scale_factor": null,
+      "gradient_accumulation_steps": null,
+      "beta_1": 0.9,
+      "beta_2": 0.999,
+      "epsilon": 1e-07,
+      "amsgrad": false
+    },
+    "parameters": 14447272,
+    "training_seconds": 1209.3483513069805
+  }
+}

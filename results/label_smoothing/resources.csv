@@ -1,0 +1,3 @@
+model,parameters,training_seconds
+baseline,14447272,1209.3483513069805
+label_smoothing,14447272,1206.9286118699238
