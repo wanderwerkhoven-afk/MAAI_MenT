@@ -1,0 +1,9 @@
+Kenmerk,Waarde
+Unieke bronzinnen training,52215.0
+Herhaalde bronzinnen training (extra rijen),7286.0
+Identieke zinsparen training (extra rijen),2.0
+Validatierijen met bronzin in training,2895.0
+Validatierijen met identiek zinspaar in training,0.0
+Validatie bronoverlap (%),22.707663346144795
+Engelse trainzinnen >20 ruwe woorden,21.0
+Nederlandse trainzinnen >21 ruwe woorden incl. markers,40.0
