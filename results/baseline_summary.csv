@@ -6,7 +6,5 @@ Stijging validatieloss (%),26.259599314891304
 Train token-accuracy (%),92.09068417549133
 Validatie token-accuracy (%),74.01525378227234
 Train-validatiekloof (pp),18.075430393218994
-Nulmodel token-accuracy (%),14.352154230760569
-Winst boven nulmodel (pp),59.66309955151176
 Parameters,14447272.0
 Trainingstijd (min),20.15580585511634
